@@ -301,6 +301,8 @@ h2 { font-size: clamp(2.2rem, 7vw, 3.6rem); max-width: 18ch; }
 .plan span { color: var(--mist); font-size: 0.9rem; }
 .note { color: var(--mist); font-size: 0.9rem; }
 .cards, .steps, .trio { display: grid; gap: 14px; }
+.heat-top { display: grid; gap: 28px; }
+.heat-top img { width: 100%; height: auto; border-radius: 4px; }
 .card, .trio article {
   border: 1px solid var(--line);
   background: var(--white);
@@ -332,6 +334,7 @@ details p { margin-top: 0; color: var(--mist); }
 footer { border-top: 1px solid var(--line); padding: 36px 0 64px; color: var(--mist); font-size: 0.92rem; background: var(--cream); }
 footer .brand-name { font-family: var(--display); color: var(--forest); font-size: 2rem; }
 @media (min-width: 800px) {
+  .heat-top { grid-template-columns: 1.05fr 0.95fr; align-items: center; }
   .hero-grid, .shop-grid { grid-template-columns: 1.05fr 0.95fr; align-items: center; padding: 48px 0; }
   .hero .hero-grid { padding: 28px 0 48px; }
   .benefits { grid-template-columns: repeat(4, 1fr); }
@@ -424,9 +427,13 @@ footer .brand-name { font-family: var(--display); color: var(--forest); font-siz
 
   <section id="heat">
     <div class="wrap">
+      <div class="heat-top"><div>
       <p class="kicker">In the heat</p>
       <h2>Oil seals moisture. It does not add it.</h2>
       <p class="sub">Heat and trapped humidity dry the hair and warm the scalp at the same time. A heavy butter feels moist at first, then sits on the scalp. Water is what braids actually need. Oil only holds that water in place.</p>
+      </div>
+      <img src="images/braids.jpg" width="900" height="910" loading="lazy" alt="Smiling woman in sunglasses and a white robe with long, sunlit highlighted braids and curls">
+      </div>
       <div class="trio" style="margin-top:22px">
         <article>
           <p class="num">01</p>
